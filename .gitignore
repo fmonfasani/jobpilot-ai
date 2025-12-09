@@ -34,3 +34,78 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# ============================
+# ❌ AEOS COGNITIVE SYSTEM FILES
+# ============================
+# Never expose the brain.
+AGENTS.md
+aeos/
+agents/
+.qoder/
+.qoder/**
+
+# Internal agent prompts & cognitive graphs
+**/agent-*.md
+**/agents/**/*.md
+
+# Local orchestrator configs
+*.qoder
+*.qodersettings
+*.persona
+settings.local.json
+settings.json
+
+# ============================
+# 🔒 SECRETS / KEYS
+# ============================
+.env
+*.env
+.env.*
+.env.local
+.env.production
+*.key
+*.pem
+secret*
+secrets/
+tokens/
+credentials/
+config/auth.json
+
+# ============================
+# 🧪 LOCAL DATA / TEMP FILES
+# ============================
+node_modules/
+dist/
+build/
+.cache/
+tmp/
+*.log
+logs/
+nohup.out
+
+# ============================
+# 🐳 CONTAINERS & DEPLOYMENT
+# ============================
+docker-compose.override.yml
+*.iml
+*.docker
+*.tar
+
+# ============================
+# 📦 SYSTEM / OS FILES
+# ============================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# ============================
+# 💡 IGNORE GENERATED SERVICES
+# ============================
+# Services AEOS may autogenerate
+job-ingestion-service/
+job-search-pipeline/
+scaling-monitoring-strategy.md
+monitoring-config.json
